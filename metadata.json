@@ -1,0 +1,6 @@
+{
+  "name": "IdeaForge AI",
+  "description": "AI-powered startup idea validation platform generating deep analysis, viability scores, competitor matrices, and MVP roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
